@@ -1,5 +1,5 @@
 # Description
-It is important to distinguish the T cell inflamed Tumor types (Hot tumor) and non-T cell inflamed tumor types (Cold tumor) for successful cancer immuno-therapy. This function distinguish the T cell inflamed, intermediate, and non T cell inflamed phenotype in the cancer RNA sequencing data. 
+we recently developed R package that predict T cell inflamed tumors with RNA seq expression data. Tcellinflamed_Function is the first package to detect T cell inflamed subset to help interpret cancer gene expression data. This package will be beneficial to distinguish T cell inflamed hot tumor and Non-T cell inflamed cold tumor to optimize selection of right patients who will benefit from ICIs.  
 
 # Usage
 Tcellinflamed_Function(Inputfile, Numberofgenes)
