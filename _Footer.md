@@ -10,7 +10,7 @@ library(devtools)
 
 library(Tcellinflamed)
 
-'# Users can download Tcellinflamed_Function: 
+\# Users can download Tcellinflamed_Function: 
 
 install.packages("C:\Tcellinflamed\Tcellinflamed.tar.gz",repos=NULL, type="source")
 
@@ -18,7 +18,7 @@ library(Tcellinflamed)
 
 setwd("C:\Tcellinflamed\")
 
-'# Users can extract T cell effector gene subset
+\# Users can extract T cell effector gene subset
 
 inputfile<-read.csv("C:\Tcellinflamed\TCGA-LUAD_tumoronly_lcpm.csv")
 
@@ -35,7 +35,7 @@ inputfilelist<-read.csv("C:\Tcellinflamed\inputfile_example.csv")
 
 Tcellinflamed_Function(Inputfile, Numberofgenes)
 
-‘# How can extract T cell inflamed subset(Tcellinflamed_Function input) in your expression file
+\# How can extract T cell inflamed subset(Tcellinflamed_Function input) in your expression file
 
 # Inputfile
 Users can simply use log CPM file(csv) which contains T cell relative Genes(row name) and it's expressions
