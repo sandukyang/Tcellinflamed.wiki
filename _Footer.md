@@ -17,7 +17,7 @@ install.packages("C:\\\Tcellinflamed\\\Tcellinflamed.tar.gz",repos=NULL, type="s
 
 library(Tcellinflamed)
 
-setwd("C:\\\Tcellinflamed\\\")
+setwd("C:\\\Tcellinflamed\\\\")
 
 \# Users can extract T cell effector gene subset
 
