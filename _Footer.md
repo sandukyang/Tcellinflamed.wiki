@@ -32,7 +32,7 @@ inputfilelist<-inputfile[Tcellgene,]
 
 write.csv(inputfilelist,"C:\\\Tcellinflamed\\\inputfile_example.csv",row.names=FALSE)
 
-inputfilelist<-read.csv("C:\\\Tcellinflamed\\\inputfile_example.csv")
+Inputfile<-read.csv("C:\\\Tcellinflamed\\\inputfile_example.csv")
 
 Tcellinflamed_Function(Inputfile, Numberofgenes)
 
