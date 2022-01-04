@@ -11,7 +11,7 @@ library(devtools)
 
 library(Tcellinflamed)
 
-\# Users can download Tcellinflamed_Function: 
+\# Users can download Tcellinflamed_Function: https://github.com/sandukyang/Tcellinflamed/blob/main/Tcellinflamed.tar.gz
 
 install.packages("C:\\\Tcellinflamed\\\Tcellinflamed.tar.gz",repos=NULL, type="source")
 
@@ -41,7 +41,7 @@ Tcellinflamed_Function(Inputfile, Numberofgenes)
 # Inputfile
 Users can simply use log CPM file(csv) which contains T cell relative Genes(row name) and it's expressions
 
-Example file is available in the https:
+Example file is available in the https://github.com/sandukyang/Tcellinflamed/blob/main/inputfile_example.csv
 
 Using nrow(inputfile) code, users can easily generate the result files. or users can write number of testing genes (T cell relative genes).
 
