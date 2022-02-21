@@ -18,15 +18,15 @@ Established gene signatures were referenced by Gajewski T cell-inflamed signatur
 #  Installation and example usage
 library(devtools)
 
-install.packages("C:\\TcellInflamedDetector\\TcellInflamedDetector.tar.gz",repos=NULL, type="source")
+install.packages("C:\\\TcellInflamedDetector\\\TcellInflamedDetector.tar.gz",repos=NULL, type="source")
 
 library(TcellInflamedDetector)
 
-setwd("C:\\TcellinflamedDetector\\")
+setwd("C:\\\TcellinflamedDetector\\\")
 
-Inputfile<-read.csv("C:\\TcellinflamedDetector\\inputfile_example.csv")
+Inputfile<-read.csv("C:\\\TcellinflamedDetector\\\inputfile_example.csv")
 
-CTLfile<-read.csv("C:\\TcellinflamedDetector\\CTL.csv")
+CTLfile<-read.csv("C:\\\TcellinflamedDetector\\\CTL.csv")
 
 TcellInflamedDetector(Inputfile,CTLfile) 
 
