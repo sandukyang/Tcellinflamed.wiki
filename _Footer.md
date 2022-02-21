@@ -7,6 +7,8 @@ Established gene signatures were referenced by Gajewski T cell-inflamed signatur
 
  Users can create TcellInflamedDetector folder in the users local C Directory and download these files from bottom URLs
 
+#  Download URLs
+
  TcellInflamedDetector.tar.gz : https://github.com/sandukyang/Tcellinflamed/blob/main/TcellInflamedDetector.tar.gz
 
  inputfile_example.csv : https://github.com/sandukyang/Tcellinflamed/blob/main/inputfile_example.csv
