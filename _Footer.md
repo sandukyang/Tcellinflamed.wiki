@@ -6,36 +6,23 @@ Tcell inflamed relative gene signature
 Established gene signatures were referenced by Gajewski T cell-inflamed signature, IFN-gamma related signature, T cell effector signature and Immune cytolytic activity signature(Luke et al., 2019)(Spranger et al., 2016).
 
 # Installation and example usage
+# Users can create TcellInflamedDetector folder in the C Directory and download TcellInflamedDetector.tar.gz, inputfile_example.csv, CTL.csv file from github website
+# TcellInflamedDetector.tar.gz : 
+# inputfile_example.csv : https://github.com/sandukyang/Tcellinflamed/blob/main/inputfile_example.csv
 
 library(devtools)
 
-library(Tcellinflamed)
+install.packages("C:\\TcellInflamedDetector\\TcellInflamedDetector.tar.gz",repos=NULL, type="source")
 
-\# Users can download Tcellinflamed_Function: https://github.com/sandukyang/Tcellinflamed/blob/main/Tcellinflamed.tar.gz
+library(TcellInflamedDetector)
 
-install.packages("C:\\\Tcellinflamed\\\Tcellinflamed.tar.gz",repos=NULL, type="source")
+setwd("C:\\TcellinflamedDetector\\")
 
-library(Tcellinflamed)
+Inputfile<-read.csv("C:\\TcellinflamedDetector\\inputfile_example.csv")
 
-setwd("C:\\\Tcellinflamed\\\\")
+CTLfile<-read.csv("C:\\TcellinflamedDetector\\CTL.csv")
 
-\# Users can extract T cell effector gene subset
-
-inputfile<-read.csv("C:\\\Tcellinflamed\\\TCGA-LUAD_tumoronly_lcpm.csv")
-
-CTL<-c("GZMA","PRF","GZMB","PRF1","EOMES","IFNG","TNF","CXCL9","CXCL10","CD8A","CD4","FOXP3","ICOS","CTLA4","IRF1","CCL2","CCL3","CCL4","GZMK","HLA.DMA","HLA.
-DMB","HLA.DOA","HLA.DOB","CCL5","CD27","CD274","PDCD1LG2","CD276","CMKLR1","CXCR6","HLA.DQA1","HLA.DRB1","HLA.E","IDO1","LAG3","NKG7","PSMB10","STAT1","TIGIT")
-
-Tcellgene<-inputfile$Gene %in% CTL
-
-inputfilelist<-inputfile[Tcellgene,]
-
-write.csv(inputfilelist,"C:\\\Tcellinflamed\\\inputfile_example.csv",row.names=FALSE)
-
-Inputfile<-read.csv("C:\\\Tcellinflamed\\\inputfile_example.csv")
-
-Tcellinflamed_Function(Inputfile, Numberofgenes)
-
+TcellInflamedDetector(Inputfile,CTLfile) 
 
 
 # Inputfile
@@ -43,13 +30,13 @@ Users can simply use log CPM file(csv) which contains T cell relative Genes(row 
 
 Example file is available in the https://github.com/sandukyang/Tcellinflamed/blob/main/inputfile_example.csv
 
-Using nrow(inputfile) code, users can easily generate the result files. or users can write number of testing genes (T cell relative genes).
+Using nrow(inputfile) code, users can easily generate the result files. or users can add or edit testing genes  (T cell relative genes).
 
 # Author(s)
 San-Duk Yang, Hyun-Seok Park
 
 # Examples
-Tcellinflamed_Function(a.csv,nrow(inputfile))
+Tcellinflamed_Function(a.csv,CTLfile)
 
 # Reference
 
