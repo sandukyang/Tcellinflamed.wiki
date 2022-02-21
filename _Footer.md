@@ -5,7 +5,6 @@ A major issue in immune checkpoint inhibitor is a lack of efficacy. Previous stu
 Tcell inflamed relative gene signature
 Established gene signatures were referenced by Gajewski T cell-inflamed signature, IFN-gamma related signature, T cell effector signature and Immune cytolytic activity signature(Luke et al., 2019)(Spranger et al., 2016).
 
-
  Users can create TcellInflamedDetector folder in the users local C Directory and download these files from bottom URLs
 
  TcellInflamedDetector.tar.gz : https://github.com/sandukyang/Tcellinflamed/blob/main/TcellInflamedDetector.tar.gz
