@@ -4,7 +4,8 @@ A major issue in immune checkpoint inhibitor is a lack of efficacy. Previous stu
 
 Established gene signatures were referenced by Gajewski T cell-inflamed signature, IFN-gamma related signature, T cell effector signature and Immune cytolytic activity signature (Luke et al., 2019)(Spranger et al., 2016).
 
- Users can create TcellInflamedDetector folder in the users local Directory and download these files from bottom URLs 
+ Users can create TcellInflamedDetector folder in the users local Directory(for example, C directory) and download these files from bottom URLs. 
+ our inputfile_example.csv can be replaced by users RNA-seq log CPM expression data file(csv format). 
 
 #  Download file URLs
 
@@ -41,7 +42,7 @@ Using nrow(inputfile) code, users can easily generate the result files. or users
 San-Duk Yang, Hyun-Seok Park
 
 # Examples
-Tcellinflamed_Function(a.csv,CTLfile)
+TcellInflamedDetector(inputfile_example.csv,CTLfile)
 
 # Reference
 
